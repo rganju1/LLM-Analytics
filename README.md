@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35695734/README.md)
 # LLM Pulse
 
 A responsive LLM analytics dashboard built with React + Vite. Compare model catalog entries and manually track token usage and estimated spend in one place.
